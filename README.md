@@ -17,12 +17,8 @@ Backend engineer with 6+ years building high-availability systems at Deutsche Te
 
 ## Impact
 
-- Built a v5 user-lookup API for the consumer app with in-query MongoDB lookups (Deutsche Telekom Digital Labs)
 - Built multi-tenant, event-driven microservices for wallet transactions at 10K+ TPS using Kafka, idempotent APIs (Paytm)
 - Standardised observability via structured logs, OpenTelemetry tracing, and Prometheus dashboards, reducing production issue resolution time by 60% (Paytm)
-- Rebuilt investment holdings infra with optimised parent-child models, improving portfolio query latency by 35% (ET Money)
-- Built real-time alerting and RCA dashboard integrated with Sentry and Grafana, cutting incident response time by 75% (ET Money)
-- Built a scalable loyalty backend for Club Apparel Group, enabling campaign, redemption, and referral features for 5 M users (TechTree IT Systems Pvt. Ltd.)
 
 ## Featured work
 
@@ -43,6 +39,11 @@ Backend engineer with 6+ years building high-availability systems at Deutsche Te
   - Built a v5 user-lookup API for the consumer app with in-query MongoDB lookups
   - Built an AI-assisted delivery and production-triage toolkit: service topology checked against what is deployed, read-only production guardrails and evidence-only root-cause reports
 - **Software Engineer**, Paytm · Nov 2023 to June 2026
+  - Built multi-tenant, event-driven microservices for wallet transactions at 10K+ TPS using Kafka, idempotent APIs
+  - Implemented the claim processing backend for Paytm's 'Cancel Protect', using risk-assessment APIs to determine booking eligibility and automate refund approvals
+  - Developed the search backend for Paytm Travel, integrating NLP services to translate natural language queries into executable flight and train search parameters
+  - Standardised observability via structured logs, OpenTelemetry tracing, and Prometheus dashboards, reducing production issue resolution time by 60%
+  - Enabled zero-downtime GitLab CI/CD deployments using Kubernetes rollouts and container health checks
 - **Software Engineer**, ET Money · Feb 2023 to Nov 2023
 - **Associate Product Engineer**, TechTree IT Systems Pvt. Ltd. · Jan 2021 to Feb 2023
 
