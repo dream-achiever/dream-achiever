@@ -13,7 +13,7 @@ I build agentic AI systems that design, ship, test and debug enterprise software
 ## Right now
 
 - 💼 Enterprise Agentic AI Engineer (Software Engineer II) at **Deutsche Telekom Digital Labs**
-- 🔭 Building **workgraph** (see below)
+- 🔭 Building **Future Marketing Platform, Campaign Brain & Workgraph** (see below)
 - 📍 Gurugram, Haryana, India
 - 🔎 Open to: Agentic AI / AI platform engineering roles, remote
 - 💬 Ask me about: Agentic AI, Multi-agent systems, MCP
