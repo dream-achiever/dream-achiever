@@ -48,7 +48,7 @@ I build agentic AI systems that design, ship, test and debug enterprise software
 
 **Milestones**
 
-- **Jun 2026**: Joined Deutsche Telekom Digital Labs as a Java backend engineer on a customer-campaign platform
+- **Jun 2026**: Joined Deutsche Telekom Digital Labs as a backend engineer on a customer-campaign platform
 - **Jul 2026**: Started workgraph: cross-repo code graphs for AI agents behind one MCP server
 - **Jul 2026**: Started the agentic delivery lifecycle at work: service topology agents can reason over
 - **Aug 2026**: Promoted per-repo topology fragments into one canonical platform map with ownership and flows
