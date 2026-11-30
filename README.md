@@ -29,7 +29,6 @@ Backend engineer with 5.5+ years building high-availability systems at Deutsche 
 | Project | What it does | Stack | ★ |
 |---|---|---|---|
 | [Coding-Questions](https://github.com/dream-achiever/Coding-Questions) | 300+ data structures and algorithms solutions in Java, by topic: trees, graphs, DP, linked lists, hashing and more (GeeksforGeeks, AtCoder) | Java, algorithms, atcoder, competitive-programming | 0 |
-| [TrieSearch](https://github.com/dream-achiever/TrieSearch) | A search application that uses Trie data structure to search documents, suggest and autocomplete search text | JavaScript | 0 |
 
 ## Tech stack
 
