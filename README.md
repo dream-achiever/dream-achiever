@@ -32,9 +32,9 @@ I build agentic AI systems that design, ship, test and debug enterprise software
 ## Featured work
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-workgraph-dark.svg"><img alt="workgraph: Local-first orchestrator for AI coding agents: fresh code graphs across many repos behind one MCP server, a shared agent hub (skills, rules, memory, hooks) synced to 8 AI tools, guardrails, and daily automation on free local models. 290+ commits since Jul 2026, 90 architecture decisions, 260+ test files (private repo)" src="assets/card-workgraph-light.svg" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-workgraph-dark.svg"><img alt="workgraph: Local-first orchestrator for AI coding agents: fresh code graphs across many repos behind one MCP server, a shared agent hub (skills, rules, memory, hooks) synced to 8 AI tools, guardrails, and daily automation on free local models. 290+ commits since Jul 2026, 89 architecture decisions, 260+ test files (private repo)" src="assets/card-workgraph-light.svg" width="49%"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-agentic-sdlc-for-an-enterprise-platform-dark.svg"><img alt="Agentic SDLC for an enterprise platform: Multi-agent delivery and production triage at Deutsche Telekom: canonical service topology proven against deployed tags, evidence-only RCA pipeline with golden-incident evals, 320-scenario E2E kit, prod-safe query guards (employer repo)" src="assets/card-agentic-sdlc-for-an-enterprise-platform-light.svg" width="49%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-agent-hub-dark.svg"><img alt="Agent hub: One source of truth for every AI agent on a laptop: 180+ skills I wrote (component knowledge, E2E tests, RCA playbooks), rules, shared memory, lessons that agents record and humans approve, chains and hooks (part of workgraph)" src="assets/card-agent-hub-light.svg" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-agent-hub-dark.svg"><img alt="Agent hub: One source of truth for every AI agent on a laptop: 260+ skills, most written by me (29 component-knowledge, 99 E2E-test, RCA playbooks), rules, shared memory, lessons that agents record and humans approve, chains and hooks (part of workgraph)" src="assets/card-agent-hub-light.svg" width="49%"></picture>
 <a href="https://github.com/dream-achiever/Coding-Questions"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-coding-questions-dark.svg"><img alt="Coding-Questions: 300+ data structures and algorithms solutions in Java, by topic: trees, graphs, DP, linked lists, hashing and more (GeeksforGeeks, AtCoder)" src="assets/card-coding-questions-light.svg" width="49%"></picture></a>
 </p>
 
@@ -42,8 +42,8 @@ I build agentic AI systems that design, ship, test and debug enterprise software
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img alt="Commits per week" src="assets/activity-light.svg" width="100%"></picture>
 
-- Monthly commits: Jul 2026 **126** · Aug 2026 **86** · Sep 2026 **11** · Oct 2026 **13** · Nov 2026 **223**
-- Yearly commits: 2026 **459**
+- Monthly commits: Jul 2026 **126** · Aug 2026 **86** · Sep 2026 **11** · Oct 2026 **13** · Nov 2026 **224**
+- Yearly commits: 2026 **460**
 - _Counted from my own commits across private and employer repos; only the totals are public._
 
 **Milestones**
