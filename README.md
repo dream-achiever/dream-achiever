@@ -24,6 +24,7 @@ Backend engineer with 6+ years building high-availability systems at Deutsche Te
 
 | Project | What it does | Stack | ★ |
 |---|---|---|---|
+| **workgraph** | Local-first workspace intelligence for AI coding agents: keeps code graphs of many repos fresh, links them across repos and answers through one MCP server; runs daily dev automation on local models. 280+ commits since Jul 2026, 89 architecture decisions, 120K lines of Python, 250+ test files (private repo) | Python, MCP, SQLite, Ollama, macOS launchd | — |
 | [Coding-Questions](https://github.com/dream-achiever/Coding-Questions) | 300+ data structures and algorithms solutions in Java, by topic: trees, graphs, DP, linked lists, hashing and more (GeeksforGeeks, AtCoder) | Java, algorithms, atcoder, competitive-programming | 0 |
 
 ## Tech stack
