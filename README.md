@@ -4,7 +4,7 @@
 
 **Software Engineer II at Deutsche Telekom Digital Labs · ex-Paytm, ET Money · Java, Spring Boot, Kafka, microservices**
 
-Backend engineer with 5.5+ years building high-availability systems at Deutsche Telekom Digital Labs, Paytm, ET Money and TechTree. I build Java and Spring Boot microservices that stay correct and fast at scale: customer-journey campaigns at Deutsche Telekom, wallet transactions at 10K+ TPS at Paytm, and a loyalty platform for 5M users.
+Backend engineer with 6+ years building high-availability systems at Deutsche Telekom Digital Labs, Paytm, ET Money and TechTree. I build Java and Spring Boot microservices that stay correct and fast at scale: customer-journey campaigns at Deutsche Telekom, wallet transactions at 10K+ TPS at Paytm, and a loyalty platform for 5M users.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/rishabhsethia16/)
 
@@ -42,7 +42,7 @@ Backend engineer with 5.5+ years building high-availability systems at Deutsche 
   - Made the campaign lifecycle more reliable: versioned state-check jobs, edits that no longer overwrite campaign state, and batched lookups with a request-scoped cache
   - Built a v5 user-lookup API for the consumer app with in-query MongoDB lookups
   - Built an AI-assisted delivery and production-triage toolkit: service topology checked against what is deployed, read-only production guardrails and evidence-only root-cause reports
-- **Software Engineer**, Paytm · Nov 2023 to 2026
+- **Software Engineer**, Paytm · Nov 2023 to June 2026
 - **Software Engineer**, ET Money · Feb 2023 to Nov 2023
 - **Associate Product Engineer**, TechTree IT Systems Pvt. Ltd. · Jan 2021 to Feb 2023
 
