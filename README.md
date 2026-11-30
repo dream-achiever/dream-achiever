@@ -6,9 +6,14 @@
 
 Backend engineer with 5.5 years building high-availability fintech and retail systems at Paytm, ET Money and TechTree. I build Java and Spring Boot microservices that stay correct and fast at scale: wallet transactions at 10K+ TPS, a loyalty platform for 5M users, and observability that cut production issue resolution time by 60%.
 
-💼 Software Engineer at Paytm · 📍 Faridabad, Haryana, India · 🔎 Open to: Senior backend roles, remote
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/rishabhsethia16/)
 
-[LinkedIn](https://www.linkedin.com/in/rishabhsethia16/)
+## About me
+
+- 💼 Software Engineer at **Paytm**
+- 📍 Faridabad, Haryana, India
+- 🔎 Open to: Senior backend roles, remote
+- 💬 Ask me about: Java, Spring Boot, Microservices
 
 ## Impact
 
@@ -28,7 +33,7 @@ Backend engineer with 5.5 years building high-availability fintech and retail sy
 
 ## Tech stack
 
-`Java` `Spring Boot` `Microservices` `Kafka` `REST APIs` `SQL` `Multithreading` `AWS` `Kubernetes` `OpenTelemetry` `Prometheus` `Grafana` `Jenkins` `React`
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat&logo=springboot&logoColor=white) ![Microservices](https://img.shields.io/badge/Microservices-4B5563?style=flat&logo=serverfault&logoColor=white) ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-6BA539?style=flat&logo=openapiinitiative&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![Multithreading](https://img.shields.io/badge/Multithreading-4B5563?style=flat&logo=openjdk&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white) ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-000000?style=flat&logo=opentelemetry&logoColor=white) ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white) ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=white)
 
 ## Experience
 
@@ -38,6 +43,6 @@ Backend engineer with 5.5 years building high-availability fintech and retail sy
 
 ## Get in touch
 
-[LinkedIn](https://www.linkedin.com/in/rishabhsethia16/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/rishabhsethia16/)
 
 <!-- workgraph:presence:end -->
