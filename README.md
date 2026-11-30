@@ -11,7 +11,7 @@ Backend engineer with 5.5+ years building high-availability systems at Deutsche 
 ## About me
 
 - 💼 Software Engineer II at **Deutsche Telekom Digital Labs**
-- 📍 Faridabad, Haryana, India
+- 📍 Gurugram, Haryana, India
 - 🔎 Open to: Senior backend roles, remote
 - 💬 Ask me about: Java, Spring Boot, Microservices
 
