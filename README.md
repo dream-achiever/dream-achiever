@@ -24,7 +24,7 @@ I build agentic AI systems that design, ship, test and debug enterprise software
 
 - Built an AI-driven delivery lifecycle for a 22-service customer-campaign platform: agents go from solution design (HLD/LLD, task cut) to code to E2E-verified merge requests (Deutsche Telekom Digital Labs)
 - Built an agentic production-triage pipeline (normalise, classify, runbook, query, trace log to code, RCA) that cites deployed code and live evidence; 30+ incident RCAs, scored on golden incidents (Deutsche Telekom Digital Labs)
-- Built a 320-scenario local E2E kit across 18 services (Kafka, Mongo, Redis, MySQL, S3, HTTP stubs) that agents run before every change (Deutsche Telekom Digital Labs)
+- Built a 820+-scenario local E2E kit across 18 services (Kafka, Mongo, Redis, MySQL, S3, HTTP stubs) that agents run before every change (Deutsche Telekom Digital Labs)
 - Built read-only guardrails for agents: production query guard, MCP rate gate and per-environment write rules over 50 MCP servers (Deutsche Telekom Digital Labs)
 - Built multi-tenant, event-driven microservices for wallet transactions at 10K+ TPS using Kafka, idempotent APIs (Paytm)
 - Standardised observability via structured logs, OpenTelemetry tracing, and Prometheus dashboards, reducing production issue resolution time by 60% (Paytm)
@@ -32,9 +32,9 @@ I build agentic AI systems that design, ship, test and debug enterprise software
 ## Featured work
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-workgraph-dark.svg"><img alt="workgraph: Local-first orchestrator for AI coding agents: fresh code graphs across many repos behind one MCP server, a shared agent hub (skills, rules, memory, hooks) synced to 8 AI tools, guardrails, and daily automation on free local models. 440+ commits since Jul 2026, 97 architecture decisions, 430+ test files (private repo)" src="assets/card-workgraph-light.svg" width="49%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-agentic-sdlc-for-an-enterprise-platform-dark.svg"><img alt="Agentic SDLC for an enterprise platform: Multi-agent delivery and production triage at Deutsche Telekom: canonical service topology proven against deployed tags, evidence-only RCA pipeline with golden-incident evals, 320-scenario E2E kit, prod-safe query guards (employer repo)" src="assets/card-agentic-sdlc-for-an-enterprise-platform-light.svg" width="49%"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-agent-hub-dark.svg"><img alt="Agent hub: One source of truth for every AI agent on a laptop: 260+ skills, most written by me (71 component-knowledge, 38 E2E-test, RCA playbooks), rules, shared memory, lessons that agents record and humans approve, chains and hooks (part of workgraph)" src="assets/card-agent-hub-light.svg" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-workgraph-dark.svg"><img alt="workgraph: Local-first orchestrator for AI coding agents: fresh code graphs across many repos behind one MCP server, a shared agent hub (skills, rules, memory, hooks) synced to 8 AI tools, guardrails, and daily automation on free local models. 450+ commits since Jul 2026, 97 architecture decisions, 430+ test files (private repo)" src="assets/card-workgraph-light.svg" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-agentic-sdlc-for-an-enterprise-platform-dark.svg"><img alt="Agentic SDLC for an enterprise platform: Multi-agent delivery and production triage at Deutsche Telekom: canonical service topology proven against deployed tags, evidence-only RCA pipeline with golden-incident evals, 820+-scenario E2E kit, prod-safe query guards (employer repo)" src="assets/card-agentic-sdlc-for-an-enterprise-platform-light.svg" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-agent-hub-dark.svg"><img alt="Agent hub: One source of truth for every AI agent on a laptop: 270+ skills, most written by me (71 component-knowledge, 38 E2E-test, RCA playbooks), rules, shared memory, lessons that agents record and humans approve, chains and hooks (part of workgraph)" src="assets/card-agent-hub-light.svg" width="49%"></picture>
 <a href="https://github.com/dream-achiever/Coding-Questions"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-coding-questions-dark.svg"><img alt="Coding-Questions: 300+ data structures and algorithms solutions in Java, by topic: trees, graphs, DP, linked lists, hashing and more (GeeksforGeeks, AtCoder)" src="assets/card-coding-questions-light.svg" width="49%"></picture></a>
 </p>
 
@@ -42,8 +42,8 @@ I build agentic AI systems that design, ship, test and debug enterprise software
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img alt="Commits per week" src="assets/activity-light.svg" width="100%"></picture>
 
-- Monthly commits: Jul 2026 **126** · Aug 2026 **86** · Sep 2026 **11** · Oct 2026 **21** · Nov 2026 **263** · Dec 2026 **164**
-- Yearly commits: 2026 **671**
+- Monthly commits: Jul 2026 **126** · Aug 2026 **86** · Sep 2026 **11** · Oct 2026 **21** · Nov 2026 **263** · Dec 2026 **175**
+- Yearly commits: 2026 **682**
 - _Counted from my own commits across private and employer repos; only the totals are public._
 
 **Milestones**
