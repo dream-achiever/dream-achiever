@@ -42,8 +42,8 @@ I build agentic AI systems that design, ship, test and debug enterprise software
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img alt="Commits per week" src="assets/activity-light.svg" width="100%"></picture>
 
-- Monthly commits: Jul 2026 **126** · Aug 2026 **86** · Sep 2026 **11** · Oct 2026 **21** · Nov 2026 **261** · Dec 2026 **722**
-- Yearly commits: 2026 **1227**
+- Monthly commits: Jul 2026 **126** · Aug 2026 **86** · Sep 2026 **11** · Oct 2026 **21** · Nov 2026 **261** · Dec 2026 **730**
+- Yearly commits: 2026 **1235**
 - _Counted from my own commits across private and employer repos; only the totals are public._
 
 **Milestones**
